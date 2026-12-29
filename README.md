@@ -1,4 +1,4 @@
-# House rules for Claude
+# House rules for Claude: your personal CLAUDE.md generator
 
 Create your own CLAUDE.md by answering a few simple questions. There is no blank page and no guessing what to include.
 
