@@ -2,7 +2,7 @@
 
 Create your own CLAUDE.md by answering a few simple questions. There is no blank page and no guessing what to include.
 
-**[Use it in your browser](https://sayantan92sanyal.github.io/house-rules/)** or [open it on Claude](https://claude.ai/artifact/Uy9S8Qy3fwo75iv5XDH6iZ).
+**[Use House rules on Claude](https://claude.ai/artifact/Uy9S8Qy3fwo75iv5XDH6iZ)**
 
 ![The home page, showing a house with seven labelled floors](docs/home.png)
 
